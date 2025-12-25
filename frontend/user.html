@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>User Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar">
+    <h2>Booking Motor</h2>
+    <ul>
+      <li>Dashboard</li>
+      <li>Booking Saya</li>
+      <li onclick="logout()">Logout</li>
+    </ul>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <span>User</span>
+      <button onclick="logout()">Logout</button>
+    </header>
+
+    <section class="content">
+
+      <div class="card">
+        <h3>Buat Booking</h3>
+        
+        <input type="date" id="bookingDate">
+
+        <select id="serviceType">
+          <option>Ganti Oli</option>
+          <option>Servis Ringan</option>
+        </select>
+
+        <button onclick="buatBooking()">Booking</button>
+      </div>
+
+      <div class="card">
+        <h3>Booking Saya</h3>
+        <ul id="myBooking"></ul>
+      </div>
+
+    </section>
+  </main>
+
+</div>
+
+<script src="js/user.js"></script>
+</body>
+</html>

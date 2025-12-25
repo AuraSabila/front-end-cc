@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>Booking Motor</h2>
+    <ul>
+      <li>Dashboard</li>
+      <li>Data Booking</li>
+      <li onclick="logout()">Logout</li>
+    </ul>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <span>Admin</span>
+      <button onclick="logout()">Logout</button>
+    </header>
+
+    <!-- CONTENT -->
+    <section class="content">
+
+      <!-- TABLE BOOKING -->
+      <div class="card">
+        <h3>Daftar Booking</h3>
+
+        <table>
+          <thead>
+            <tr>
+                <th>No</th>
+                <th>User</th>
+                <th>Servis</th>
+                <th>Tanggal</th>
+                <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="adminBookingTable">
+            <!-- diisi JS -->
+          </tbody>
+        </table>
+      </div>
+
+    </section>
+  </main>
+
+</div>
+
+<script src="js/admin.js"></script>
+</body>
+</html>
